@@ -1,9 +1,9 @@
 ---
-name: qa-testcase-workflow
-description: Generate requirement-based QA test cases and test deliverables from Axure, Figma, PRD, wiki, or app flows. Use when the user wants Chinese test cases in CSV/table style, high-volume functional cases (for example 100-300+), actual requirement logic instead of generic coverage, or a deliverable set such as 测试用例/测试报告/bug描述. Package output in the established case format with columns 编号/模块/子模块/测试点/前置/输入/预期结果/优先级.
+name: qa-yongli-xihua
+description: QA用例细化。Generate requirement-based QA test cases and test deliverables from Axure, Figma, PRD, wiki, or app flows. Use when the user wants Chinese test cases in CSV/table style, high-volume functional cases (for example 100-300+), actual requirement logic instead of generic coverage, or a deliverable set such as 测试用例/测试报告/bug描述. Package output in the established case format with columns 编号/模块/子模块/测试点/前置/输入/预期结果/优先级.
 ---
 
-# QA Testcase Workflow
+# QA用例细化
 
 Use this skill when the user wants testing artifacts rather than code changes.
 
